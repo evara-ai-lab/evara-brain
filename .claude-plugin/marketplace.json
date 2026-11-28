@@ -1,0 +1,14 @@
+{
+  "name": "evara",
+  "owner": {
+    "name": "Evara AI Lab (trial)"
+  },
+  "plugins": [
+    {
+      "name": "evara-core",
+      "source": "./plugins/evara-core",
+      "description": "Loads CORE.md at session start, asks for lessons at the end of a task, and blocks deletes on the Shared Drive.",
+      "version": "0.1.0"
+    }
+  ]
+}

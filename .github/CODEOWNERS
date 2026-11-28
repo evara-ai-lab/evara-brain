@@ -1,0 +1,6 @@
+# Changes to these paths need approval from the admins team.
+# Replace <org> with the organization name.
+/CORE.md            @<org>/admins
+/plugins/           @<org>/admins
+/.claude-plugin/    @<org>/admins
+/.github/           @<org>/admins
