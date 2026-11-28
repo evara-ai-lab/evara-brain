@@ -13,7 +13,7 @@ New lessons go to `evara-lessons`, not here.
 ## Try it in Claude Code
 
 ```
-git clone https://github.com/<org>/evara-brain C:\Evara\brain
-/plugin marketplace add <org>/evara-brain
+git clone https://github.com/evara-ai-lab/evara-brain C:\Evara\brain
+/plugin marketplace add evara-ai-lab/evara-brain
 /plugin install evara-core@evara
 ```

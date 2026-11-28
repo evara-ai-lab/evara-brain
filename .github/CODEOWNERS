@@ -1,6 +1,6 @@
 # Changes to these paths need approval from the admins team.
-# Replace <org> with the organization name.
-/CORE.md            @<org>/admins
-/plugins/           @<org>/admins
-/.claude-plugin/    @<org>/admins
-/.github/           @<org>/admins
+# Replace evara-ai-lab with the organization name.
+/CORE.md            @evara-ai-lab/admins
+/plugins/           @evara-ai-lab/admins
+/.claude-plugin/    @evara-ai-lab/admins
+/.github/           @evara-ai-lab/admins
